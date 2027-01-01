@@ -29,7 +29,9 @@ export interface Content {
     intro: string
     filterLabel: string
     searchLabel: string
-    all: string
+    others: (n: number) => string
+    all: (n: number) => string
+    featured: string
     categories: Record<Category, string>
     indexTitle: string
     indexText: string
@@ -80,10 +82,12 @@ export const content: Record<Lang, Content> = {
       intro: 'As 13 demos rodam no navegador, com dados de demonstração. Não precisa instalar nem criar conta.',
       filterLabel: 'Filtrar por tipo',
       searchLabel: 'Buscar por nome ou tecnologia',
-      all: 'Todos',
+      others: (n) => `Outros ${n}`,
+      all: (n) => `Todos os ${n}`,
+      featured: 'Destaque',
       categories: { fullstack: 'Full stack', api: 'APIs e web', cs: 'Algoritmos', games: 'Jogos' },
-      indexTitle: 'Todos os projetos',
-      indexText: 'Filtre por tipo ou busque uma tecnologia.',
+      indexTitle: 'Mais projetos',
+      indexText: 'Filtre por tipo ou busque uma tecnologia. A busca inclui os destaques acima.',
       demo: 'Testar demo ao vivo',
       gif: 'Ver GIF da Unity',
       details: 'Como funciona',
@@ -198,10 +202,12 @@ export const content: Record<Lang, Content> = {
       intro: 'All 13 demos run in the browser with sample data. Nothing to install, no account needed. Most of them are in Portuguese.',
       filterLabel: 'Filter by type',
       searchLabel: 'Search by name or technology',
-      all: 'All',
+      others: (n) => `Other ${n}`,
+      all: (n) => `All ${n}`,
+      featured: 'Featured',
       categories: { fullstack: 'Full stack', api: 'APIs and web', cs: 'Algorithms', games: 'Games' },
-      indexTitle: 'All projects',
-      indexText: 'Filter by type or search for a technology.',
+      indexTitle: 'More projects',
+      indexText: 'Filter by type or search for a technology. Search includes the featured projects above.',
       demo: 'Try live demo',
       gif: 'See Unity GIF',
       details: 'How it works',

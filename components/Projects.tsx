@@ -169,12 +169,15 @@ function Showcase({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
 
 function Index({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
   const t = content[lang].projects
-  const [category, setCategory] = useState<Category | 'all'>('all')
+  const [category, setCategory] = useState<Category | 'others' | 'all'>('others')
   const [query, setQuery] = useState('')
 
   const terms = normalize(query).split(/\s+/).filter(Boolean)
   const visible = projects.filter((p) => {
-    if (category !== 'all' && p.category !== category) return false
+    // Os destaques acabaram de aparecer acima: a lista abre sem eles, mas a busca alcança todos.
+    if (category === 'others') {
+      if (p.featured && terms.length === 0) return false
+    } else if (category !== 'all' && p.category !== category) return false
     const haystack = normalize([p.name[lang], p.summary[lang], ...p.stack].join(' '))
     return terms.every((term) => haystack.includes(term))
   })
@@ -185,14 +188,14 @@ function Index({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
       <p>{t.indexText}</p>
       <div className="filters">
         <div role="group" aria-label={t.filterLabel} className="tabs">
-          {(['all', ...CATEGORIES] as const).map((c) => (
+          {(['others', 'all', ...CATEGORIES] as const).map((c) => (
             <button
               key={c}
               type="button"
               aria-pressed={category === c}
               onClick={() => morphRows(() => setCategory(c))}
             >
-              {c === 'all' ? t.all : t.categories[c]}
+              {c === 'others' || c === 'all' ? t[c](c === 'all' ? projects.length : projects.length - featured.length) : t.categories[c]}
             </button>
           ))}
         </div>
@@ -210,7 +213,7 @@ function Index({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
             type="button"
             className="button"
             onClick={() => {
-              setCategory('all')
+              setCategory('others')
               setQuery('')
             }}
           >
@@ -238,7 +241,7 @@ function Row({ project: p, lang, onOpen }: ItemProps) {
           ref={shot}
           src={`/shots/${p.id}-480.webp`}
           srcSet={`/shots/${p.id}-480.webp 480w, /shots/${p.id}-960.webp 960w, /shots/${p.id}-1280.webp 1280w`}
-          sizes="(min-width: 704px) 30vw, 100vw"
+          sizes="(min-width: 1200px) 22vw, (min-width: 704px) 45vw, 100vw"
           width={480}
           height={300}
           loading="lazy"
@@ -247,6 +250,7 @@ function Row({ project: p, lang, onOpen }: ItemProps) {
       </div>
       <div>
         <h3>{p.name[lang]}</h3>
+        {p.featured && <p className="mark">{t.featured}</p>}
         <p>{p.summary[lang]}</p>
         <Actions project={p} lang={lang} onOpen={onOpen} source={() => shot.current} />
         <details>
