@@ -12,11 +12,11 @@ export function InProgress({ t }: { t: Content['wip'] }) {
           {SCENES.map((scene) => (
             <img
               key={scene}
-              src={`/wip/${scene}-1280.webp`}
-              srcSet={`/wip/${scene}-640.webp 640w, /wip/${scene}-1280.webp 1280w`}
+              src={`/dev/${scene}-1280.webp`}
+              srcSet={`/dev/${scene}-640.webp 640w, /dev/${scene}-1280.webp 1280w`}
               sizes="(min-width: 1312px) 37rem, 50vw"
               width={1280}
-              height={800}
+              height={720}
               loading="lazy"
               alt={t.game[scene]}
             />
@@ -32,7 +32,7 @@ export function InProgress({ t }: { t: Content['wip'] }) {
           <p>{t.diary.text}</p>
           <p className="stack">{t.diary.tech}</p>
         </div>
-        <img src="/wip/diary-640.webp" width={640} height={1385} loading="lazy" alt={t.diary.screen} />
+        <img src="/dev/diary-640.webp" width={640} height={1385} loading="lazy" alt={t.diary.screen} />
       </article>
     </section>
   )

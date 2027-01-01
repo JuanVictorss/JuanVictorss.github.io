@@ -19,4 +19,4 @@ npm run dev
 - `lib/content.ts`: textos, trajetória e contato nos dois idiomas
 - `app/globals.css`: tipografia, layout e efeitos
 - `public/shots/`: capturas dos projetos, em 480 e 960 px de largura
-- `public/wip/`: imagens da seção "Desenvolvendo atualmente"
+- `public/dev/`: imagens da seção "Desenvolvendo atualmente"
