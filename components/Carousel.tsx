@@ -35,8 +35,8 @@ export function Carousel({ slides, labels }: Props) {
           <li key={src}>
             <img
               src={`${src}-1280.webp`}
-              srcSet={`${src}-640.webp 640w, ${src}-1280.webp 1280w`}
-              sizes="(min-width: 900px) 44rem, 100vw"
+              srcSet={`${src}-640.webp 640w, ${src}-1280.webp 1280w, ${src}-1600.webp 1600w`}
+              sizes="(min-width: 900px) 38vw, 100vw"
               width={1280}
               height={720}
               loading="lazy"

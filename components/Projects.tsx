@@ -151,6 +151,8 @@ function Showcase({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
               <img
                 key={p.id}
                 src={`/shots/${p.id}-960.webp`}
+                srcSet={`/shots/${p.id}-960.webp 960w, /shots/${p.id}-1920.webp 1920w`}
+                sizes="38vw"
                 width={960}
                 height={600}
                 loading="lazy"
@@ -232,7 +234,16 @@ function Row({ project: p, lang, onOpen }: ItemProps) {
   return (
     <li style={{ viewTransitionName: `row-${p.id}` }}>
       <div className="thumb">
-        <img ref={shot} src={`/shots/${p.id}-480.webp`} width={480} height={300} loading="lazy" alt="" />
+        <img
+          ref={shot}
+          src={`/shots/${p.id}-480.webp`}
+          srcSet={`/shots/${p.id}-480.webp 480w, /shots/${p.id}-960.webp 960w, /shots/${p.id}-1280.webp 1280w`}
+          sizes="(min-width: 704px) 30vw, 100vw"
+          width={480}
+          height={300}
+          loading="lazy"
+          alt=""
+        />
       </div>
       <div>
         <h3>{p.name[lang]}</h3>

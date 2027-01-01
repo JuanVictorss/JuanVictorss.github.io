@@ -58,7 +58,7 @@ export function Home({ lang }: { lang: Lang }) {
             <img
               src="/juan-640.webp"
               srcSet="/juan-320.webp 320w, /juan-640.webp 640w"
-              sizes="(min-width: 900px) 23rem, 12rem"
+              sizes="(min-width: 900px) 19vw, 12rem"
               width={640}
               height={800}
               fetchPriority="high"

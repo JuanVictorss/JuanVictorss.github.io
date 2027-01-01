@@ -26,6 +26,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* Acima de Full HD tudo cresce junto com a tela: 2K e 4K mantêm as mesmas proporções. */
+html { font-size: max(100%, min(0.8333vw, 1.72svh)); }
 html { scroll-behavior: smooth; scroll-padding-top: 4rem; -webkit-text-size-adjust: 100%; background: var(--bg); }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
@@ -69,7 +71,7 @@ main:focus { outline: none; }
 .top nav a:hover { text-decoration: underline 2px; }
 .controls { display: flex; }
 .icon-button { display: inline-grid; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 600; text-decoration: none; cursor: pointer; }
-.icon-button svg { width: 1.25rem; transition: rotate 0.5s var(--ease); }
+.icon-button svg { width: 1.25rem; height: 1.25rem; transition: rotate 0.5s var(--ease); }
 .icon-button:hover svg { rotate: 180deg; }
 
 /* Abertura */
