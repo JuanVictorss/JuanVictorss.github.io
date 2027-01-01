@@ -1,7 +1,7 @@
 import type { Content } from '@/lib/content'
 import { Carousel } from './Carousel'
 
-const SCENES = ['moon', 'graveyard', 'sunrise', 'morning'] as const
+const SCENES = ['moon', 'night', 'sunrise', 'morning'] as const
 
 export function InProgress({ t }: { t: Content['wip'] }) {
   return (
@@ -12,7 +12,6 @@ export function InProgress({ t }: { t: Content['wip'] }) {
         <div>
           <h3>{t.game.name}</h3>
           <p className="summary">{t.game.summary}</p>
-          <p>{t.game.text}</p>
           <p className="stack">{t.game.tech}</p>
         </div>
         <Carousel

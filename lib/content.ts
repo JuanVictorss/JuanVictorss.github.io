@@ -48,7 +48,7 @@ export interface Content {
     title: string
     intro: string
     carousel: { region: string; previous: string; next: string; go: string }
-    game: { name: string; summary: string; text: string; tech: string; moon: string; graveyard: string; sunrise: string; morning: string }
+    game: { name: string; summary: string; tech: string; moon: string; night: string; sunrise: string; morning: string }
     diary: { name: string; summary: string; text: string; tech: string; screen: string }
   }
   career: { title: string; jobs: Job[]; educationTitle: string; education: Job[] }
@@ -98,16 +98,15 @@ export const content: Record<Lang, Content> = {
     wip: {
       title: 'Desenvolvendo atualmente',
       intro: 'Dois projetos próprios, ainda em construção e sem versão pública.',
-      carousel: { region: 'Cenas do jogo Vigília', previous: 'Cena anterior', next: 'Próxima cena', go: 'Ir para a cena' },
+      carousel: { region: 'Cenas do jogo', previous: 'Cena anterior', next: 'Próxima cena', go: 'Ir para a cena' },
       game: {
-        name: 'Vigília',
-        summary: 'Um jogo 3D de fantasia sombria, entre uma floresta, um castelo e a lua cheia.',
-        text: 'Desenvolvo por conta própria, da programação aos cenários. O nome ainda é provisório, e a história fica para o lançamento.',
+        name: 'Jogo 3D',
+        summary: 'Em desenvolvimento.',
         tech: 'Unity, C#, Blender',
-        moon: 'Cena do jogo à noite: lua cheia atrás do castelo, vista da floresta',
-        graveyard: 'Cena do jogo à noite: cemitério com névoa na floresta',
-        sunrise: 'Cena do jogo de dia: sol nascendo atrás das árvores',
-        morning: 'Cena do jogo de dia: raios de sol entre as copas da floresta',
+        moon: 'Cena noturna do jogo, com a lua ao fundo',
+        night: 'Cena noturna do jogo, com névoa',
+        sunrise: 'Cena do jogo de dia, contra o sol',
+        morning: 'Cena do jogo de dia, entre árvores',
       },
       diary: {
         name: 'My Diary',
@@ -217,16 +216,15 @@ export const content: Record<Lang, Content> = {
     wip: {
       title: 'Currently building',
       intro: 'Two projects of my own, still under construction and not public yet.',
-      carousel: { region: 'Scenes from the game Vigília', previous: 'Previous scene', next: 'Next scene', go: 'Go to scene' },
+      carousel: { region: 'Scenes from the game', previous: 'Previous scene', next: 'Next scene', go: 'Go to scene' },
       game: {
-        name: 'Vigília',
-        summary: 'A 3D dark fantasy game set between a forest, a castle and a full moon.',
-        text: 'I’m making it on my own, from the code to the scenery. The name is a working title, and the story stays secret until release.',
+        name: '3D game',
+        summary: 'In development.',
         tech: 'Unity, C#, Blender',
-        moon: 'Game scene at night: full moon behind the castle, seen from the forest',
-        graveyard: 'Game scene at night: misty graveyard in the forest',
-        sunrise: 'Game scene by day: sun rising behind the trees',
-        morning: 'Game scene by day: sunbeams through the forest canopy',
+        moon: 'Night scene from the game, with the moon in the background',
+        night: 'Misty night scene from the game',
+        sunrise: 'Daytime scene from the game, facing the sun',
+        morning: 'Daytime scene from the game, among trees',
       },
       diary: {
         name: 'My Diary',
