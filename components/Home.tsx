@@ -3,6 +3,7 @@ import type { Lang } from '@/lib/projects'
 import { CopyEmail } from './CopyEmail'
 import { Projects } from './Projects'
 import { ThemeToggle } from './ThemeToggle'
+import { InProgress } from './InProgress'
 
 export function Home({ lang }: { lang: Lang }) {
   const t = content[lang]
@@ -26,6 +27,7 @@ export function Home({ lang }: { lang: Lang }) {
           </a>
           <nav aria-label={t.nav.label}>
             <a href="#projetos">{t.nav.projects}</a>
+            <a href="#desenvolvendo">{t.nav.wip}</a>
             <a href="#trajetoria">{t.nav.career}</a>
             <a href="#contato">{t.nav.contact}</a>
           </nav>
@@ -66,6 +68,7 @@ export function Home({ lang }: { lang: Lang }) {
         </section>
 
         <Projects lang={lang} />
+        <InProgress t={t.wip} />
 
         <section id="trajetoria" className="career">
           <div className="wrap">

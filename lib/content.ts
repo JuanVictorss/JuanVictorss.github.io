@@ -20,7 +20,7 @@ interface Job {
 export interface Content {
   meta: { title: string; description: string }
   skip: string
-  nav: { label: string; projects: string; career: string; contact: string }
+  nav: { label: string; projects: string; wip: string; career: string; contact: string }
   otherLang: { label: string; short: string; href: string; lang: string }
   theme: string
   hero: { title: string; lead: string; status: string; cta: string; photo: string; }
@@ -44,6 +44,12 @@ export interface Content {
     reset: string
   }
   stage: { close: string; newTab: string; loading: string }
+  wip: {
+    title: string
+    intro: string
+    game: { name: string; text: string; tech: string; moon: string; graveyard: string; sunrise: string; morning: string }
+    diary: { name: string; text: string; tech: string; screen: string }
+  }
   career: { title: string; jobs: Job[]; educationTitle: string; education: Job[] }
   skills: { title: string; work: string; workItems: string; own: string; ownItems: string }
   contact: { title: string; text: string; copy: string; copied: string; failed: string }
@@ -58,7 +64,7 @@ export const content: Record<Lang, Content> = {
         'Desenvolvedor full stack em Caetés, PE. Java, TypeScript, Node.js e React. 13 projetos para testar direto no navegador.',
     },
     skip: 'Pular para o conteúdo',
-    nav: { label: 'Principal', projects: 'Projetos', career: 'Trajetória', contact: 'Contato' },
+    nav: { label: 'Principal', projects: 'Projetos', wip: 'Desenvolvendo', career: 'Trajetória', contact: 'Contato' },
     otherLang: { label: 'View this site in English', short: 'EN', href: '/en/', lang: 'en' },
     theme: 'Alternar entre tema claro e escuro',
     hero: {
@@ -88,6 +94,25 @@ export const content: Record<Lang, Content> = {
       reset: 'Limpar filtros',
     },
     stage: { close: 'Fechar', newTab: 'Abrir em nova aba', loading: 'Carregando a demo…' },
+    wip: {
+      title: 'Desenvolvendo atualmente',
+      intro: 'Dois projetos próprios, ainda em construção e sem versão pública.',
+      game: {
+        name: 'Vigília',
+        text: 'Jogo 3D de fantasia sombria que desenvolvo por conta própria. O nome é provisório.',
+        tech: 'Unity, C#, Blender',
+        moon: 'Cena do jogo à noite: lua cheia atrás do castelo, vista da floresta',
+        graveyard: 'Cena do jogo à noite: cemitério com névoa na floresta',
+        sunrise: 'Cena do jogo de dia: sol nascendo atrás das árvores',
+        morning: 'Cena do jogo de dia: raios de sol entre as copas da floresta',
+      },
+      diary: {
+        name: 'My Diary',
+        text: 'Aplicativo para anotar refeições, treinos e gastos do dia em um só lugar. Funciona sem internet e sincroniza depois.',
+        tech: 'Rust, Tauri, SQLite, JavaScript',
+        screen: 'Tela inicial do aplicativo, com dados de exemplo',
+      },
+    },
     career: {
       title: 'Trajetória',
       jobs: [
@@ -155,7 +180,7 @@ export const content: Record<Lang, Content> = {
         'Full stack developer in Brazil. Java, TypeScript, Node.js and React. 13 projects you can try right in the browser.',
     },
     skip: 'Skip to content',
-    nav: { label: 'Main', projects: 'Projects', career: 'Career', contact: 'Contact' },
+    nav: { label: 'Main', projects: 'Projects', wip: 'In progress', career: 'Career', contact: 'Contact' },
     otherLang: { label: 'Ver este site em português', short: 'PT', href: '/', lang: 'pt-BR' },
     theme: 'Switch between light and dark theme',
     hero: {
@@ -185,6 +210,25 @@ export const content: Record<Lang, Content> = {
       reset: 'Clear filters',
     },
     stage: { close: 'Close', newTab: 'Open in new tab', loading: 'Loading the demo…' },
+    wip: {
+      title: 'Currently building',
+      intro: 'Two projects of my own, still under construction and not public yet.',
+      game: {
+        name: 'Vigília',
+        text: 'A 3D dark fantasy game I’m making on my own. The name is a working title.',
+        tech: 'Unity, C#, Blender',
+        moon: 'Game scene at night: full moon behind the castle, seen from the forest',
+        graveyard: 'Game scene at night: misty graveyard in the forest',
+        sunrise: 'Game scene by day: sun rising behind the trees',
+        morning: 'Game scene by day: sunbeams through the forest canopy',
+      },
+      diary: {
+        name: 'My Diary',
+        text: 'An app to log the day’s meals, workouts and spending in one place. It works offline and syncs later.',
+        tech: 'Rust, Tauri, SQLite, JavaScript',
+        screen: 'App home screen in Portuguese, with sample data',
+      },
+    },
     career: {
       title: 'Career',
       jobs: [
