@@ -97,7 +97,7 @@ export const content: Record<Lang, Content> = {
           period: 'abr. 2025 até hoje',
           points: [
             'Corrijo falhas em produção no SIGAA, SIGRH e SIGAdmin, usados por 12 universidades e institutos.',
-            'Resolvo mais de 15 chamados por mês, da leitura do log à correção no código ou nos dados.',
+            'Resolvo cerca de 20 chamados por mês, da leitura do log à correção no código ou nos dados.',
           ],
           tech: 'Java, JSF, Hibernate, JBoss, PostgreSQL',
         },
@@ -194,7 +194,7 @@ export const content: Record<Lang, Content> = {
           period: 'Apr 2025 to present',
           points: [
             'I fix production failures in SIGAA, SIGRH and SIGAdmin, academic and administrative systems used by 12 Brazilian universities and institutes.',
-            'I resolve more than 15 tickets a month, from reading the log to fixing the code or the data.',
+            'I resolve about 20 tickets a month, from reading the log to fixing the code or the data.',
           ],
           tech: 'Java, JSF, Hibernate, JBoss, PostgreSQL',
         },
