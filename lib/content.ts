@@ -64,7 +64,7 @@ export const content: Record<Lang, Content> = {
     hero: {
       title: 'Ajudo a manter no\u00a0ar os sistemas de 12 universidades e institutos.',
       lead: 'Sou Juan Victor, desenvolvedor full stack. Trabalho com Java na Esig Software e crio projetos com TypeScript, Node.js e React.',
-      status: 'Disponível para vagas 100% remotas',
+      status: 'Analisando propostas',
       cta: 'Ver projetos',
       photo: 'Retrato de Juan Victor',
     },
@@ -141,7 +141,7 @@ export const content: Record<Lang, Content> = {
     },
     contact: {
       title: 'Vamos conversar',
-      text: 'Procuro uma vaga remota de desenvolvimento. O e-mail é o caminho mais rápido.',
+      text: 'Para falar de projetos ou propostas, o e-mail é o caminho mais rápido.',
       copy: 'Copiar e-mail',
       copied: 'E-mail copiado',
       failed: 'Não foi possível copiar. Selecione o endereço acima.',
@@ -161,7 +161,7 @@ export const content: Record<Lang, Content> = {
     hero: {
       title: 'I help keep the systems of 12 universities and institutes running.',
       lead: 'I’m Juan Victor, a full stack developer in Brazil. I work with Java at Esig Software and build projects with TypeScript, Node.js and React.',
-      status: 'Available for fully remote roles',
+      status: 'Considering proposals',
       cta: 'See projects',
       photo: 'Portrait of Juan Victor',
     },
@@ -238,7 +238,7 @@ export const content: Record<Lang, Content> = {
     },
     contact: {
       title: 'Let’s talk',
-      text: 'I’m looking for a remote development role. Email is the fastest way to reach me.',
+      text: 'To talk about projects or proposals, email is the fastest way to reach me.',
       copy: 'Copy email',
       copied: 'Email copied',
       failed: 'Could not copy. Select the address above.',
