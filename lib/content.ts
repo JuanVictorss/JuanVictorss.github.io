@@ -47,8 +47,9 @@ export interface Content {
   wip: {
     title: string
     intro: string
-    game: { name: string; text: string; tech: string; moon: string; graveyard: string; sunrise: string; morning: string }
-    diary: { name: string; text: string; tech: string; screen: string }
+    carousel: { region: string; previous: string; next: string; go: string }
+    game: { name: string; summary: string; text: string; tech: string; moon: string; graveyard: string; sunrise: string; morning: string }
+    diary: { name: string; summary: string; text: string; tech: string; screen: string }
   }
   career: { title: string; jobs: Job[]; educationTitle: string; education: Job[] }
   skills: { title: string; work: string; workItems: string; own: string; ownItems: string }
@@ -97,9 +98,11 @@ export const content: Record<Lang, Content> = {
     wip: {
       title: 'Desenvolvendo atualmente',
       intro: 'Dois projetos próprios, ainda em construção e sem versão pública.',
+      carousel: { region: 'Cenas do jogo Vigília', previous: 'Cena anterior', next: 'Próxima cena', go: 'Ir para a cena' },
       game: {
         name: 'Vigília',
-        text: 'Jogo 3D de fantasia sombria que desenvolvo por conta própria. O nome é provisório.',
+        summary: 'Um jogo 3D de fantasia sombria, entre uma floresta, um castelo e a lua cheia.',
+        text: 'Desenvolvo por conta própria, da programação aos cenários. O nome ainda é provisório, e a história fica para o lançamento.',
         tech: 'Unity, C#, Blender',
         moon: 'Cena do jogo à noite: lua cheia atrás do castelo, vista da floresta',
         graveyard: 'Cena do jogo à noite: cemitério com névoa na floresta',
@@ -108,7 +111,8 @@ export const content: Record<Lang, Content> = {
       },
       diary: {
         name: 'My Diary',
-        text: 'Aplicativo para anotar refeições, treinos e gastos do dia em um só lugar. Funciona sem internet e sincroniza depois.',
+        summary: 'Um aplicativo para anotar refeições, treinos e gastos do dia em um só lugar.',
+        text: 'Funciona sem internet e sincroniza quando a conexão volta.',
         tech: 'Rust, Tauri, SQLite, JavaScript',
         screen: 'Tela inicial do aplicativo, com dados de exemplo',
       },
@@ -213,9 +217,11 @@ export const content: Record<Lang, Content> = {
     wip: {
       title: 'Currently building',
       intro: 'Two projects of my own, still under construction and not public yet.',
+      carousel: { region: 'Scenes from the game Vigília', previous: 'Previous scene', next: 'Next scene', go: 'Go to scene' },
       game: {
         name: 'Vigília',
-        text: 'A 3D dark fantasy game I’m making on my own. The name is a working title.',
+        summary: 'A 3D dark fantasy game set between a forest, a castle and a full moon.',
+        text: 'I’m making it on my own, from the code to the scenery. The name is a working title, and the story stays secret until release.',
         tech: 'Unity, C#, Blender',
         moon: 'Game scene at night: full moon behind the castle, seen from the forest',
         graveyard: 'Game scene at night: misty graveyard in the forest',
@@ -224,7 +230,8 @@ export const content: Record<Lang, Content> = {
       },
       diary: {
         name: 'My Diary',
-        text: 'An app to log the day’s meals, workouts and spending in one place. It works offline and syncs later.',
+        summary: 'An app to log the day’s meals, workouts and spending in one place.',
+        text: 'It works offline and syncs when the connection is back.',
         tech: 'Rust, Tauri, SQLite, JavaScript',
         screen: 'App home screen in Portuguese, with sample data',
       },

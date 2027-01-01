@@ -1,4 +1,5 @@
 import type { Content } from '@/lib/content'
+import { Carousel } from './Carousel'
 
 const SCENES = ['moon', 'graveyard', 'sunrise', 'morning'] as const
 
@@ -7,32 +8,26 @@ export function InProgress({ t }: { t: Content['wip'] }) {
     <section id="desenvolvendo" className="wip wrap">
       <h2>{t.title}</h2>
       <p>{t.intro}</p>
-      <article className="game">
-        <div className="scenes">
-          {SCENES.map((scene) => (
-            <img
-              key={scene}
-              src={`/dev/${scene}-1280.webp`}
-              srcSet={`/dev/${scene}-640.webp 640w, /dev/${scene}-1280.webp 1280w`}
-              sizes="(min-width: 1312px) 37rem, 50vw"
-              width={1280}
-              height={720}
-              loading="lazy"
-              alt={t.game[scene]}
-            />
-          ))}
+      <article>
+        <div>
+          <h3>{t.game.name}</h3>
+          <p className="summary">{t.game.summary}</p>
+          <p>{t.game.text}</p>
+          <p className="stack">{t.game.tech}</p>
         </div>
-        <h3>{t.game.name}</h3>
-        <p>{t.game.text}</p>
-        <p className="stack">{t.game.tech}</p>
+        <Carousel
+          labels={t.carousel}
+          slides={SCENES.map((scene) => ({ src: `/dev/${scene}`, alt: t.game[scene] }))}
+        />
       </article>
-      <article className="diary">
+      <article>
         <div>
           <h3>{t.diary.name}</h3>
+          <p className="summary">{t.diary.summary}</p>
           <p>{t.diary.text}</p>
           <p className="stack">{t.diary.tech}</p>
         </div>
-        <img src="/dev/diary-640.webp" width={640} height={1385} loading="lazy" alt={t.diary.screen} />
+        <img className="phone" src="/dev/diary-640.webp" width={640} height={1385} loading="lazy" alt={t.diary.screen} />
       </article>
     </section>
   )
