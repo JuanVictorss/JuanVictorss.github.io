@@ -5,6 +5,8 @@ export type Category = 'fullstack' | 'api' | 'cs' | 'games'
 
 export interface Project {
   id: string
+  /** Ano em que o projeto foi feito. */
+  year: number
   name: Text
   /** Aparece na vitrine antes da lista completa. */
   featured: boolean
@@ -28,6 +30,7 @@ const code: Text = { pt: 'Código no GitHub', en: 'Code on GitHub' }
 export const projects: Project[] = [
   {
     id: 'pet',
+    year: 2026,
     name: same('Pet Manager'),
     featured: true,
     category: 'fullstack',
@@ -46,6 +49,7 @@ export const projects: Project[] = [
   },
   {
     id: 'api',
+    year: 2025,
     name: { pt: 'API de Jogos', en: 'Games API' },
     featured: true,
     category: 'api',
@@ -64,6 +68,7 @@ export const projects: Project[] = [
   },
   {
     id: 'elden',
+    year: 2024,
     name: same('Elden Ring Compendium'),
     featured: true,
     category: 'api',
@@ -82,6 +87,7 @@ export const projects: Project[] = [
   },
   {
     id: 'agua',
+    year: 2025,
     name: { pt: 'Fluxo de Água', en: 'Water Flow' },
     featured: true,
     category: 'fullstack',
@@ -104,6 +110,7 @@ export const projects: Project[] = [
   },
   {
     id: 'hash',
+    year: 2024,
     name: { pt: 'Tabela Hash do zero', en: 'Hash table from scratch' },
     featured: false,
     category: 'cs',
@@ -122,6 +129,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ordenacao',
+    year: 2024,
     name: { pt: 'Algoritmos de ordenação', en: 'Sorting algorithms' },
     featured: false,
     category: 'cs',
@@ -140,6 +148,7 @@ export const projects: Project[] = [
   },
   {
     id: 'tarefas',
+    year: 2025,
     name: { pt: 'Gerenciador de Tarefas', en: 'Task Manager' },
     featured: false,
     category: 'fullstack',
@@ -158,6 +167,7 @@ export const projects: Project[] = [
   },
   {
     id: 'idrive',
+    year: 2024,
     name: same('IDrive'),
     featured: false,
     category: 'fullstack',
@@ -176,6 +186,7 @@ export const projects: Project[] = [
   },
   {
     id: 'myride',
+    year: 2024,
     name: same('MyRide'),
     featured: false,
     category: 'fullstack',
@@ -197,6 +208,7 @@ export const projects: Project[] = [
   },
   {
     id: 'social',
+    year: 2024,
     name: same('Universo Online'),
     featured: false,
     category: 'fullstack',
@@ -215,6 +227,7 @@ export const projects: Project[] = [
   },
   {
     id: 'portal',
+    year: 2024,
     name: same('Portal Compass'),
     featured: false,
     category: 'api',
@@ -233,6 +246,7 @@ export const projects: Project[] = [
   },
   {
     id: 'mage',
+    year: 2023,
     name: same('Mage 2D'),
     featured: false,
     category: 'games',
@@ -252,6 +266,7 @@ export const projects: Project[] = [
   },
   {
     id: 'sunflower',
+    year: 2025,
     name: same('Bald Sunflower'),
     featured: false,
     category: 'games',

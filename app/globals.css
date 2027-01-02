@@ -118,7 +118,8 @@ main:focus { outline: none; }
 .thumb img { width: 100%; transition: scale 0.6s var(--ease); }
 .rows h3 { font-size: 1.5rem; }
 .rows p { max-width: 56ch; margin-top: 0.5rem; color: var(--soft); }
-.rows .mark { margin-top: 0.15rem; color: var(--ink); font-weight: 650; }
+.rows .year { display: flex; gap: 0.75rem; margin-top: 0.15rem; }
+.rows .mark { color: var(--ink); font-weight: 650; }
 .rows .actions { margin-top: 0.75rem; color: var(--fg); }
 summary { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }

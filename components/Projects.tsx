@@ -137,6 +137,7 @@ function Showcase({ lang, onOpen }: { lang: Lang; onOpen: Open }) {
               alt={`${t.shot}: ${p.name[lang]}`}
             />
             <h3>{p.name[lang]}</h3>
+            <p className="year"><time>{p.year}</time></p>
             <p className="summary">{p.summary[lang]}</p>
             <p>{p.details[lang]}</p>
             <Flow project={p} lang={lang} />
@@ -250,7 +251,10 @@ function Row({ project: p, lang, onOpen }: ItemProps) {
       </div>
       <div>
         <h3>{p.name[lang]}</h3>
-        {p.featured && <p className="mark">{t.featured}</p>}
+        <p className="year">
+          <time>{p.year}</time>
+          {p.featured && <span className="mark">{t.featured}</span>}
+        </p>
         <p>{p.summary[lang]}</p>
         <Actions project={p} lang={lang} onOpen={onOpen} source={() => shot.current} />
         <details>
